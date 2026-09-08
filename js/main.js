@@ -1,6 +1,6 @@
 /**
- * GULFCOM TOURS & TRAVELS - MAIN JAVASCRIPT
- * Location: Maniyoth Complex, Chinthavalappu Junction, Palayam, Kozhikode
+ * GUCOM TOURS & TRAVELS - MAIN JAVASCRIPT
+ * Location: Maniyoth Complex,Junction, Palayam, Kozhikode
  * Fast, Vanilla JS, Zero External Libraries
  */
 
@@ -128,7 +128,7 @@ function renderPackagesGrid(packages) {
         <a href="package-details.html?id=${pkg.id}" aria-label="View ${pkg.title} Tour Details">
           <img 
             src="${pkg.image}" 
-            alt="${pkg.title} Tour Package - Gulfcom Tours & Travels Calicut" 
+            alt="${pkg.title} Tour Package - GUCOM Tours & Travels Calicut" 
             class="card-img" 
             loading="lazy" 
             decoding="async"
@@ -380,7 +380,7 @@ function initModals() {
           <button type="button" class="btn btn-gold" onclick="openBookingForm('${pkg.title}', '${pkg.priceDisplay}')">
             Book Now
           </button>
-          <a href="https://wa.me/919847521066?text=${encodeURIComponent(`Hi Gulfcom Tours & Travels, I would like to inquire about the ${pkg.title} tour package (${pkg.priceDisplay} onwards). Please share the complete itinerary and offer details.`)}" target="_blank" rel="noopener noreferrer" class="btn btn-glass" style="background: #25d366; border: none; color: white;">
+          <a href="https://wa.me/91?text=${encodeURIComponent(`Hi GUCOM Tours & Travels, I would like to inquire about the ${pkg.title} tour package (${pkg.priceDisplay} onwards). Please share the complete itinerary and offer details.`)}" target="_blank" rel="noopener noreferrer" class="btn btn-glass" style="background: #25d366; border: none; color: white;">
             WhatsApp
           </a>
         </div>
@@ -417,7 +417,7 @@ function initModals() {
           </div>
           <div class="form-group">
             <label class="form-label">Phone / WhatsApp *</label>
-            <input type="tel" id="bkPhone" class="form-control" placeholder="e.g. +91 98475 21066" required />
+            <input type="tel" id="bkPhone" class="form-control" placeholder="e.g. +91 " required />
           </div>
         </div>
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
@@ -471,7 +471,7 @@ function initModals() {
     const guests = document.getElementById('bkGuests') ? document.getElementById('bkGuests').value : 'Family';
     const notes = document.getElementById('bkNotes') ? document.getElementById('bkNotes').value.trim() : '';
 
-    const text = `*New Travel Enquiry - Gulfcom Tours & Travels*
+    const text = `*New Travel Enquiry - GUCOM Tours & Travels*
 📍 *Package/Service:* ${packageName}
 👤 *Name:* ${name || 'Prospective Traveler'}
 📞 *Phone:* ${phone || 'Not specified'}
@@ -479,7 +479,7 @@ function initModals() {
 👥 *Travelers:* ${guests}
 📝 *Notes:* ${notes || 'Looking for best customized quote'}`;
 
-    window.open(`https://wa.me/919847521066?text=${encodeURIComponent(text)}`, '_blank');
+    window.open(`https://wa.me/91?text=${encodeURIComponent(text)}`, '_blank');
     closeModal();
   };
 }

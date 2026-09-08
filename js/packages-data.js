@@ -1,6 +1,6 @@
 /**
- * Gulfcom Tours & Travels - Comprehensive Packages & Services Data
- * Maniyoth Complex, Chinthavalappu Junction, Ram Mohan Road, Palayam, Kozhikode
+ * GUCOM Tours & Travels - Comprehensive Packages & Services Data
+ * Maniyoth Complex, Chi Junction, Ram Mohan Road, Palayam, Kozhikode
  */
 
 const TOURS_DATA = [
@@ -659,7 +659,7 @@ const TESTIMONIALS_DATA = [
     avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80",
     rating: 5,
     package: "Kerala Special & Munnar Tour",
-    comment: "Gulfcom Tours made our family vacation seamless and relaxing! From the Innova cab pickup at Calicut to the Alleppey houseboat, everything was top-notch. Truly the best travel agency in Palayam, Calicut."
+    comment: "GUCOM Tours made our family vacation seamless and relaxing! From the Innova cab pickup at Calicut to the Alleppey houseboat, everything was top-notch. Truly the best travel agency in Palayam, Calicut."
   },
   {
     name: "Aparna & Rahul Menon",
@@ -667,7 +667,7 @@ const TESTIMONIALS_DATA = [
     avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80",
     rating: 5,
     package: "Manali & Himachal Honeymoon",
-    comment: "Booked our honeymoon to Manali with Gulfcom. Transparent pricing, excellent mountain resort, and prompt 24/7 support throughout. Special thanks for arranging our Atal Tunnel and Sissu trip on short notice!"
+    comment: "Booked our honeymoon to Manali with GUCOM. Transparent pricing, excellent mountain resort, and prompt 24/7 support throughout. Special thanks for arranging our Atal Tunnel and Sissu trip on short notice!"
   },
   {
     name: "Sujith Kumar",
@@ -681,8 +681,8 @@ const TESTIMONIALS_DATA = [
 
 const FAQ_DATA = [
   {
-    q: "Where is Gulfcom Tours & Travels located in Calicut?",
-    a: "We are centrally located at Maniyoth Complex, Chinthavalappu Junction, Ram Mohan Road, Palayam, Kozhikode (Calicut), Kerala – 673002, conveniently near Kalyan Kendra Silks and Sarees Pvt Ltd."
+    q: "Where is GUCOM Tours & Travels located in Calicut?",
+    a: "We are centrally located at Maliyekah Complex, Chi Junction, Ram Mohan Road, Palayam, Kozhikode (Calicut), Kerala – 673002, conveniently near AKK Silks and Sarees Pvt Ltd."
   },
   {
     q: "Can I customize the tour itinerary according to my budget?",
@@ -698,6 +698,6 @@ const FAQ_DATA = [
   },
   {
     q: "How do I book or request a quote?",
-    a: "You can click 'Enquire Now' or 'Explore Packages' on this website, call us directly at +91 495 272 1066 / +91 9847 52 1066, or chat with us on WhatsApp for an immediate response."
+    a: "You can click 'Enquire Now' or 'Explore Packages' on this website, call us directly at +91  / +91 , or chat with us on WhatsApp for an immediate response."
   }
 ];
